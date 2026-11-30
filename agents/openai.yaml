@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿辉的产品修复"
+  short_description: "上传两张图，自动识别要修的照片，修复商品和包装小字，查看即时对比并保存成品。"
+  default_prompt: "用 $ahui-product-repair 修复照片里的商品。"
