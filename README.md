@@ -23,10 +23,6 @@
 
 **安装包下载：[product-repair.zip](https://github.com/yhhgongzuo/Product-Repair/releases/latest/download/product-repair.zip)**
 
-**下载演示图：** 鼠标停留文件，左上角就有下载按钮。
-
-![下载演示图](assets/tutorial/download-demo.png)
-
 把「阿辉的产品修复.zip」交给 AI，然后只说一句：
 
 ```text
@@ -100,10 +96,8 @@
 ├── agents/
 │   └── openai.yaml             # 技能显示名、简介与默认触发句
 ├── assets/
-│   ├── preview/
-│   │   └── template.html       # 修复前后对比页模板（可离线打开、支持缩放与下载）
-│   └── tutorial/
-│       └── download-demo.png   # 教程中的安装包下载演示图
+│   └── preview/
+│       └── template.html       # 修复前后对比页模板（可离线打开、支持缩放与下载）
 ├── references/
 │   └── prompt.md               # 局部编辑提示词写法（两张图的分工、文字与透视约束）
 ├── scripts/
