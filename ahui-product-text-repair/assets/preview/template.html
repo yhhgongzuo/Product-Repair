@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>产品修复前后对比</title>
+<title>产品文字修复前后对比</title>
 <style>
 :root{color-scheme:dark;--bg:#01030a;--surface:#050b19;--line:#162440;--ink:#f1f6ff;--muted:#95a8c7;--accent:#4388f5;--split:50%;--ratio:1.33}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 15% 0%,#07327a38,transparent 48%),radial-gradient(ellipse at 92% 70%,#071e522a,transparent 45%),var(--bg);color:var(--ink);font:14px/1.6 'Segoe UI','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}button,input{font:inherit}button{cursor:pointer;border:1px solid #1b3055;border-radius:9px;background:#071226;color:#dceaff;padding:10px 17px;transition:background .18s,border-color .18s,box-shadow .18s}button:hover{background:#0c2043;border-color:#699ce0;box-shadow:0 4px 18px #04112d40}button:focus-visible,input:focus-visible{outline:2px solid #89c5ff;outline-offset:5px}button svg{width:16px;height:16px;vertical-align:-3px;margin-right:8px}.shell{max-width:1376px;margin:auto;padding:0 42px 24px}
@@ -41,13 +41,13 @@ body{background:radial-gradient(ellipse at 12% -12%,#102c5845 0%,transparent 48%
 </head>
 <body>
 <main class="shell">
- <div class="masthead"><div class="brand"><span class="brand-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" stroke="#c8e1ff" stroke-width="1.5"/><path d="M12 4v16" stroke="#c8e1ff" stroke-width="1.5"/><path d="M7 9l-2 3 2 3M17 9l2 3-2 3" stroke="#c8e1ff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>阿辉的产品修复 Skill</strong><small>VISUAL REVIEW STUDIO</small></div></div><span class="masthead-note"><i></i> BEFORE &amp; AFTER</span></div>
- <header><div><div class="eyebrow">IMAGE COMPARISON</div><h1>产品修复前后对比</h1><p class="hint">拖动分界线对比修复前后，滚动鼠标滚轮放大查看细节。</p></div><div class="top-actions"><a id="viewOriginal" class="action-link" target="_blank" rel="noopener">查看修复成品</a><a id="openFolder" class="action-link action-primary">下载修复成品</a><button id="fullscreen" type="button">⛶ 全屏查看</button></div></header>
- <section class="viewer" id="viewer" aria-label="完整场景修复前后对比">
+ <div class="masthead"><div class="brand"><span class="brand-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" stroke="#c8e1ff" stroke-width="1.5"/><path d="M12 4v16" stroke="#c8e1ff" stroke-width="1.5"/><path d="M7 9l-2 3 2 3M17 9l2 3-2 3" stroke="#c8e1ff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>阿辉的产品文字修复</strong><small>VISUAL REVIEW STUDIO</small></div></div><span class="masthead-note"><i></i> BEFORE &amp; AFTER</span></div>
+ <header><div><div class="eyebrow">IMAGE COMPARISON</div><h1>产品文字修复前后对比</h1><p class="hint">拖动分界线对比修复前后的文字，滚动鼠标滚轮放大核对。</p></div><div class="top-actions"><a id="viewOriginal" class="action-link" target="_blank" rel="noopener">查看修复成品</a><a id="openFolder" class="action-link action-primary">下载修复成品</a><button id="fullscreen" type="button">⛶ 全屏查看</button></div></header>
+ <section class="viewer" id="viewer" aria-label="产品文字修复前后的整图对比">
   <div class="viewer-bar"><span class="bar-title"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.5" y="2" width="13" height="12" rx="2" stroke="currentColor"/><path d="M8 2v12" stroke="currentColor"/></svg> 修复前 / 修复后</span><div class="bar-tools"><span class="zoom-info" id="zoomInfo">100%</span><button id="exitFullscreen" class="bar-btn" type="button" hidden>退出全屏</button><button id="resetView" class="bar-btn" type="button">恢复适配</button></div></div>
   <div class="stage-wrap"><div class="stage" id="stage">
-   <div class="canvas" id="canvas"><img id="before" alt="修复前的完整场景" draggable="false">
-   <div class="after-layer" id="afterLayer"><img id="after" alt="修复后的完整场景" draggable="false"></div>
+   <div class="canvas" id="canvas"><img id="before" alt="文字修复前的完整场景" draggable="false">
+   <div class="after-layer" id="afterLayer"><img id="after" alt="文字修复后的完整场景" draggable="false"></div>
    </div><div class="line" id="line"><div class="handle" aria-hidden="true"><span>‹</span><span>›</span></div></div>
    <span class="label before-label" id="beforeLabel">修复前 <small>BEFORE</small></span><span class="label after-label" id="afterLabel">修复后 <small>AFTER</small></span>
   </div></div>
@@ -58,7 +58,7 @@ body{background:radial-gradient(ellipse at 12% -12%,#102c5845 0%,transparent 48%
  </section>
  <div class="folder-bar"><span class="folder-tag">成品目录</span><code id="folderPath">正在加载…</code><button id="copyPath" type="button">复制路径</button><p class="folder-tip">点击“下载修复成品”保存图片。上方显示成品的保存目录。</p></div>
  <div class="note"><p id="alignment"></p><p>支持鼠标拖动、触屏与键盘方向键</p></div>
- <div class="footer"><span>VISUAL REVIEW</span><span>产品修复 · 完整场景对比</span></div>
+ <div class="footer"><span>VISUAL REVIEW</span><span>产品文字修复 · 完整场景对比</span></div>
 </main>
 <script id="repair-image-data" type="application/json">__IMAGE_DATA__</script>
 <script id="folder-data" type="application/json">__FOLDER_DATA__</script>
@@ -128,7 +128,7 @@ async function load(){
   canvas.style.width=Nw+'px';canvas.style.height=Nh+'px';
   byId('dimensions').innerHTML=`修复前 <b>${data.beforeOriginalSize[0]} × ${data.beforeOriginalSize[1]}</b>　修复后 <b>${b.naturalWidth} × ${b.naturalHeight}</b>`;
   const mismatch=Math.abs((a.naturalWidth/a.naturalHeight)/(b.naturalWidth/b.naturalHeight)-1)>.001;
-  byId('alignment').textContent='将鼠标移到商品上，滚动滚轮查看细节。放大后拖动画面可平移，拖动圆形手柄可对比同一位置。点“恢复适配”回到整图。';
+  byId('alignment').textContent='将鼠标移到印字处，滚动滚轮放大核对文字。放大后拖动画面可平移，拖动圆形手柄可对比同一位置。点“恢复适配”回到整图。';
   update(50);
   requestAnimationFrame(()=>requestAnimationFrame(()=>{clampPan();applyTransform()}));
  }catch(error){byId('error').hidden=false;byId('error').textContent=error.message}

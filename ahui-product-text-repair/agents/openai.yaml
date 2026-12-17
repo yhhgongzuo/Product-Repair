@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿辉的产品文字修复"
+  short_description: "上传待修照片和同款清晰参考图，修正产品、包装或标签上的乱码、错漏字和变形字。"
+  default_prompt: "用 $ahui-product-text-repair 对照同款清晰参考图，修正待修照片中产品上的乱码和变形字，保留原构图。"

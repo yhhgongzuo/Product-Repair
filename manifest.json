@@ -1,0 +1,15 @@
+{
+  "skill": "ahui-product-text-repair",
+  "source_utc": "2026-12-17T07:58:12Z",
+  "content_revision": "e61421ef3d5fec4606b9a9782c9ca1c3b78074a586a68246a734f57434af9038",
+  "sha256": {
+    "INSTALL.md": "47f5948042aae57b1770ff27468ce4b54b64b5e412aef9b8992b94d151f345df",
+    "install.py": "41511b589352dc671faaae99e45914df1587d65de3e2d30494f26d168a15b32e",
+    "HOST-ADAPTER.md": "0029053750f6d9af6144d8069a005e0ff7399ada0a240c053c738efbf2284f6b",
+    "ahui-product-text-repair/agents/openai.yaml": "32d66764bea6d4997f7b9df70515d87502ff31323ee23842ef29849c6dd44cfb",
+    "ahui-product-text-repair/assets/preview/template.html": "d9e9b1ac63caf47c530ff815f78cb5042da62866c0d87debb6f99adbdf98ac7c",
+    "ahui-product-text-repair/references/prompt.md": "1962ac78e8e479a546ea682e5e483a905ab6f861b2cc7cde929bf38331307c6b",
+    "ahui-product-text-repair/scripts/patch.py": "dbfa759757258b23ec3c10c81a7e893de8a917c232e8db9e641304e72a526a63",
+    "ahui-product-text-repair/SKILL.md": "f80cecfc46e5569c3e1aa86cddc8310785f7228c9b2a44ce51e5089ff0efb17b"
+  }
+}
